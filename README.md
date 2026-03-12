@@ -1,0 +1,1 @@
+# jogoadivinha-o.py
